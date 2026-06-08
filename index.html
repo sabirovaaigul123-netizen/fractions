@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тьютор по десятичным дробям</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <div class="header">
+      <h1>🧮 Тьютор по десятичным дробям</h1>
+      <button class="btn btn-secondary" id="settingsBtn">Настройки</button>
+    </div>
+
+    <div class="problem-area">
+      <div class="problem" id="problem">Загрузка...</div>
+    </div>
+
+    <div class="input-area">
+      <input type="text" id="answerInput" placeholder="Ваш ответ..." autocomplete="off">
+      <button class="btn btn-primary" id="submitBtn">Проверить</button>
+    </div>
+
+    <div class="result" id="result">
+      <div class="result-title"></div>
+      <div class="result-text"></div>
+    </div>
+
+    <div class="hint-box" id="hintBox">
+      <div class="hint-box-title">💡 Подсказка</div>
+      <div class="hint-box-text" id="hintText"></div>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-hint" id="hintBtn">💡 Подсказка</button>
+      <button class="btn btn-success" id="newProblemBtn">Новая задача</button>
+      <span class="stats" id="stats">Решено: 0/0</span>
+    </div>
+  </div>
+
+  <div class="modal" id="settingsModal">
+    <div class="modal-content">
+      <h2>Настройки API</h2>
+      <p class="hint">Введите ваш ключ OpenRouter. Ключ сохраняется в браузере локально.</p>
+      <label for="apiKeyInput">OpenRouter API Key</label>
+      <input type="password" id="apiKeyInput" placeholder="sk-or-v1-...">
+      <div class="modal-actions">
+        <button class="btn btn-secondary" id="settingsCancel">Отмена</button>
+        <button class="btn btn-primary" id="settingsSave">Сохранить</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/ai.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
